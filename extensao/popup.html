@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central de Monitoramento IA</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="strip">
+      <span class="code" id="clock">--.--.---- // --:--:--</span>
+    </div>
+    <div class="head-body">
+      <img class="mascot" src="mascot.png" alt="Mascote: computador correndo">
+      <div class="head-text">
+        <div class="kicker">Central de monitoramento IA</div>
+        <p class="status"><span class="dot" id="dot"></span><span id="last">Verificando…</span></p>
+      </div>
+      <div class="actions">
+        <button id="refresh" title="Verificar agora" aria-label="Verificar agora">↻</button>
+        <a id="open-tab" href="popup.html?tab=1" target="_blank" title="Abrir em aba" aria-label="Abrir em aba">⤢</a>
+      </div>
+    </div>
+  </header>
+  <main id="cards" class="cards"></main>
+  <footer class="foot"><span id="foot-l"></span><span id="foot-r"></span></footer>
+  <script src="popup.js"></script>
+</body>
+</html>
